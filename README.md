@@ -11,6 +11,7 @@
 
 | 项目 | 预览 | 简介 | 链接 |
 |---|---|---|---|
+| 方格印像 | <img width="320" alt="双色方格头像编辑器的实机画面" src="./thumbs/portfolio-fangge-avatar.webp"> | 上传照片或自选五官生成双色方格头像，支持自动抠图、20 张名人示例和四档精度导出。 | [Demo](https://tools.xiaosang.cc/fangge-avatar/) · [Repo](https://github.com/holynova/fangge-avatar) |
 | PhotoClean · 极简暗房相册整理 | <img width="320" alt="PhotoClean 3D 年鉴书架与暗房清理预览" src="./thumbs/portfolio-photoclean.webp"> | OLED 极简暗房本地相册整理工具（Android 原生 APK + macOS/Windows）：3D 年鉴翻页书、大视频与相似连拍诊断、焦点大图清理流、离线上百城拍摄地解析，零网络权限。 | [下载](https://photoclean.xiaosang.cc/) · [APK](https://github.com/holynova/photoclean/releases/latest) · [Repo](https://github.com/holynova/photoclean) |
 | 去留 · 照片整理与随机回顾 | <img width="320" alt="去留照片盲盒与短视频流移动端预览" src="./thumbs/portfolio-quliu-clone.webp"> | 「去留」Web 与原生 Android 客户端复刻版：用随机照片盲盒、上滑动态模糊删废片、抖音式刷自己的短视频、EXIF 详情与「回到那天」同日故事，零压力整理相册，零网络权限。 | [Demo](https://quliu.xiaosang.cc/) · [APK](https://github.com/holynova/quliu-clone/releases/latest) · [Repo](https://github.com/holynova/quliu-clone) |
 | 冥河渡资 | <img width="320" alt="冥河渡资手机竖屏实机画面" src="./thumbs/portfolio-styx-fare.webp"> | 六把冥界武器、神明构筑与六份守关悬赏，含卷动地图和 268 项图鉴的移动端生存游戏。 | [Demo](https://tools.xiaosang.cc/styx-fare/) · [Repo](https://github.com/holynova/styx-fare) |
