@@ -11,6 +11,7 @@
 
 | 项目 | 预览 | 简介 | 链接 |
 |---|---|---|---|
+| 微景观测站 | <img width="320" alt="暴风骤雨中的远海渔船和三维海洋剖面" src="./thumbs/portfolio-pelagic-weather-station.webp"> | 可旋转的 Three.js 微景，涵盖自然、奇幻和末日三个系列，共 13 个场景、52 种动态状态，配有独立环境声。 | [Demo](https://pelagic-weather-station.xiaosang.cc/) · [Repo](https://github.com/holynova/pelagic-weather-station) |
 | 方格印像 | <img width="320" alt="双色方格头像编辑器的实机画面" src="./thumbs/portfolio-fangge-avatar.webp"> | 上传照片或自选五官生成双色方格头像，支持自动抠图、20 张名人示例和四档精度导出。 | [Demo](https://tools.xiaosang.cc/fangge-avatar/) · [Repo](https://github.com/holynova/fangge-avatar) |
 | PhotoClean · 极简暗房相册整理 | <img width="320" alt="PhotoClean 3D 年鉴书架与暗房清理预览" src="./thumbs/portfolio-photoclean.webp"> | OLED 极简暗房本地相册整理工具（Android 原生 APK + macOS/Windows）：3D 年鉴翻页书、大视频与相似连拍诊断、焦点大图清理流、离线上百城拍摄地解析，零网络权限。 | [下载](https://photoclean.xiaosang.cc/) · [APK](https://github.com/holynova/photoclean/releases/latest) · [Repo](https://github.com/holynova/photoclean) |
 | 去留 · 照片整理与随机回顾 | <img width="320" alt="去留照片盲盒与短视频流移动端预览" src="./thumbs/portfolio-quliu-clone.webp"> | 「去留」Web 与原生 Android 客户端复刻版：用随机照片盲盒、上滑动态模糊删废片、抖音式刷自己的短视频、EXIF 详情与「回到那天」同日故事，零压力整理相册，零网络权限。 | [Demo](https://quliu.xiaosang.cc/) · [APK](https://github.com/holynova/quliu-clone/releases/latest) · [Repo](https://github.com/holynova/quliu-clone) |
