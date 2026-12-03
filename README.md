@@ -11,8 +11,9 @@
 
 | 项目 | 预览 | 简介 | 链接 |
 |---|---|---|---|
+| PhotoClean · 极简暗房相册整理 | <img width="320" alt="PhotoClean 3D 年鉴书架与暗房清理预览" src="./thumbs/portfolio-photoclean.webp"> | OLED 极简暗房本地相册整理工具（Android 原生 APK + macOS/Windows）：3D 年鉴翻页书、大视频与相似连拍诊断、焦点大图清理流、离线上百城拍摄地解析，零网络权限。 | [下载](https://photoclean.xiaosang.cc/) · [APK](https://github.com/holynova/photoclean/releases/latest) · [Repo](https://github.com/holynova/photoclean) |
+| 去留 · 照片整理与随机回顾 | <img width="320" alt="去留照片盲盒与短视频流移动端预览" src="./thumbs/portfolio-quliu-clone.webp"> | 「去留」Web 与原生 Android 客户端复刻版：用随机照片盲盒、上滑动态模糊删废片、抖音式刷自己的短视频、EXIF 详情与「回到那天」同日故事，零压力整理相册，零网络权限。 | [Demo](https://quliu.xiaosang.cc/) · [APK](https://github.com/holynova/quliu-clone/releases/latest) · [Repo](https://github.com/holynova/quliu-clone) |
 | 冥河渡资 | <img width="320" alt="冥河渡资手机竖屏实机画面" src="./thumbs/portfolio-styx-fare.webp"> | 六把冥界武器、神明构筑与六份守关悬赏，含卷动地图和 268 项图鉴的移动端生存游戏。 | [Demo](https://tools.xiaosang.cc/styx-fare/) · [Repo](https://github.com/holynova/styx-fare) |
-| 去留 · 照片整理与随机回顾 | <img width="320" alt="去留照片盲盒与短视频流移动端预览" src="./thumbs/portfolio-quliu-clone.webp"> | 「去留」Web 复刻版：用随机照片盲盒、上滑动态模糊删废片、抖音式刷自己的短视频、EXIF 详情与「回到那天」同日故事，零压力整理相册，支持纯本地零上传导入。 | [Demo](https://quliu.xiaosang.cc/) · [Repo](https://github.com/holynova/quliu-clone) |
 | AI 编程三重视角 · Zara / poteto / Pocock | <img width="320" alt="AI 编程三重视角 PC 专题预览" src="./thumbs/portfolio-ai-coding-thinkers.webp"> | 收录 Zara Zhang、poteto（Lauren Tan）与 Matt Pocock 一手观点与 16 支核验 YouTube 视频，每人一套 30 分钟差异化 PC 原型：16:9 审美翻页画册、Prompt 对照实验台与 6 阶段工程流水线。 | [Demo](https://ai-coding-thinkers.xiaosang.cc/) · [Repo](https://github.com/holynova/ai-coding-thinkers) |
 | 香港美食地图与真口碑食单 | <img width="320" alt="香港美食地图与真口碑食单移动端预览" src="./thumbs/portfolio-hk-food-guide.webp"> | 全港 29 家核验食店地图与攻略：含 5 家平价米其林一星、8 家知名名店与 16 家本地私藏，支持一键导航与微信食单复制。 | [Demo](https://hk-food-guide.xiaosang.cc/) · [Repo](https://github.com/holynova/hk-food-guide) |
 | 传奇世界幸存者 · 移动版 | <img width="320" alt="传奇世界幸存者 · 移动版实机画面" src="./thumbs/portfolio-woool-survivor-mobile.webp"> | 单指走位，用战士、法师或道士挑战八章首领。1.1 版有两场独立试招，经典版也可继续。 | [Demo](https://xiaosang.cc/woool-survivor-mobile/next/) · [Repo](https://github.com/holynova/woool-survivor-mobile) |
