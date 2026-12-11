@@ -11,6 +11,7 @@
 
 | 项目 | 预览 | 简介 | 链接 |
 |---|---|---|---|
+| Poteto 实践手册 | <img width="320" alt="Poteto 实践手册移动版网页预览" src="./thumbs/portfolio-poteto-handbook.webp"> | 精选 @poteto（Lauren Tan）26 条 AI 工程实战与 33 段可一键复制英文原版 Prompt，含双语对照、场景检索与结果分享卡。 | [Demo](https://tools.xiaosang.cc/poteto-handbook/) · [Repo](https://github.com/holynova/poteto-handbook) |
 | 微景观测站 | <img width="320" alt="暴风骤雨中的远海渔船和三维海洋剖面" src="./thumbs/portfolio-pelagic-weather-station.webp"> | 可旋转的 Three.js 微景，涵盖自然、奇幻和末日三个系列，共 13 个场景、52 种动态状态，配有独立环境声。 | [Demo](https://pelagic-weather-station.xiaosang.cc/) · [Repo](https://github.com/holynova/pelagic-weather-station) |
 | 潮流周刊资源索引 | <img width="320" alt="潮流周刊资源列表和筛选器" src="./thumbs/portfolio-weekly-tools-atlas.webp"> | 搜索和筛选 50 期潮流周刊中推荐的 263 个工具、网站和文章。 | [Demo](https://tools.xiaosang.cc/weekly-tools-atlas/) · [Repo](https://github.com/holynova/weekly-tools-atlas) |
 | 方格印像 | <img width="320" alt="双色方格头像编辑器的实机画面" src="./thumbs/portfolio-fangge-avatar.webp"> | 上传照片或自选五官生成双色方格头像，支持自动抠图、20 张名人示例和四档精度导出。 | [Demo](https://tools.xiaosang.cc/fangge-avatar/) · [Repo](https://github.com/holynova/fangge-avatar) |
