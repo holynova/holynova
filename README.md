@@ -11,6 +11,7 @@
 
 | 项目 | 预览 | 简介 | 链接 |
 |---|---|---|---|
+| 纸间 · Paper Flow | <img width="320" alt="纸间 Paper Flow 3D 书流预览" src="./thumbs/portfolio-paper-flow.webp"> | 收录 121 本豆瓣已读纸质书的 3D 书流与拟真翻页短评手记：平装书脊光影、丝滑直开过渡、平铺检索与离线二维码分享卡。 | [Demo](https://paper-flow.xiaosang.cc/) · [Repo](https://github.com/holynova/paper-flow) |
 | 神奇提示词 · Magic Prompts | <img width="320" alt="神奇提示词三栏中英双语工作台预览" src="./thumbs/portfolio-magic-prompts.webp"> | 精选 67 条高杠杆 AI 提示词工作台，含 38 条英文原句中译、实时检索、分类筛选、一键复制与离线二维码分享卡。 | [Demo](https://tools.xiaosang.cc/magic-prompts/) · [Repo](https://github.com/holynova/magic-prompts) |
 | 调式琴房 · Piano Modes | <img width="320" alt="调式琴房卡通互动钢琴预览" src="./thumbs/portfolio-piano-modes.webp"> | 选 12 首经典钢琴曲，在 C 大调、自然小调与和声小调间无断层实时切调，含乐句自动切调、Yamaha C5 采样音色与卡通互动琴键。 | [Demo](https://piano-modes.xiaosang.cc/) · [Repo](https://github.com/holynova/piano-modes) |
 | 怪诞刺绣社 | <img width="320" alt="怪诞刺绣社" src="./thumbs/portfolio-odd-stitches.webp"> | 125 枚超现实刺绣章插画。按绣字搜索，放大查看针脚，收藏或下载喜欢的作品。 | [Demo](https://odd-stitches.xiaosang.cc/) · [Repo](https://github.com/holynova/odd-stitches) |

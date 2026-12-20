@@ -11,6 +11,7 @@
 
 | Project | Preview | Description | Links |
 |---|---|---|---|
+| Paper Flow | <img width="320" alt="Paper Flow 3D paperback bookshelf preview" src="./thumbs/portfolio-paper-flow.webp"> | Interactive 3D paperback bookshelf and realistic 2.5D page-curl reading archive for 121 Douban books, featuring tile search and offline QR share cards. | [Demo](https://paper-flow.xiaosang.cc/) · [Repo](https://github.com/holynova/paper-flow) |
 | Magic Prompts | <img width="320" alt="Magic Prompts three-pane bilingual workbench preview" src="./thumbs/portfolio-magic-prompts.webp"> | Curated minimalist workbench of 67 high-leverage AI prompts with 38 Chinese translations, instant search, one-click copy, and offline QR share cards. | [Demo](https://tools.xiaosang.cc/magic-prompts/) · [Repo](https://github.com/holynova/magic-prompts) |
 | Piano Modes | <img width="320" alt="Piano Modes interactive cartoon piano preview" src="./thumbs/portfolio-piano-modes.webp"> | Play 12 famous piano pieces and morph seamlessly across Major, Natural Minor, and Harmonic Minor with phrase-synced auto-morph, Yamaha C5 grand samples, and cartoon keys. | [Demo](https://piano-modes.xiaosang.cc/) · [Repo](https://github.com/holynova/piano-modes) |
 | Odd Stitches | <img width="320" alt="Odd Stitches" src="./thumbs/portfolio-odd-stitches.webp"> | Explore 125 surreal patch illustrations. Search the stitched captions, zoom in on the threadwork, and save favorites or download originals. | [Demo](https://odd-stitches.xiaosang.cc/) · [Repo](https://github.com/holynova/odd-stitches) |
