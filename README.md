@@ -11,6 +11,7 @@
 
 | 项目 | 预览 | 简介 | 链接 |
 |---|---|---|---|
+| 怪诞刺绣社 | <img width="320" alt="怪诞刺绣社" src="./thumbs/portfolio-odd-stitches.webp"> | 125 枚超现实刺绣章插画。按绣字搜索，放大查看针脚，收藏或下载喜欢的作品。 | [Demo](https://odd-stitches.xiaosang.cc/) · [Repo](https://github.com/holynova/odd-stitches) |
 | 董其昌艺术全览图志 | <img width="320" alt="董其昌艺术全览图志交互图志预览" src="./thumbs/portfolio-dong-qichang-art.webp"> | 以交互图表与 17 幅博物馆原作高清图版全景拆解董其昌（1555–1636）南北宗画论、笔墨势法、书画交融与传世《关山雪霁图卷》。 | [Demo](https://tools.xiaosang.cc/dong-qichang-art/) · [Repo](https://github.com/holynova/dong-qichang-art) |
 | 八大山人艺术全览图志 | <img width="320" alt="八大山人艺术全览图志交互图志预览" src="./thumbs/portfolio-bada-shanren-art.webp"> | 以交互图表与 17 幅博物馆馆藏原作全景梳理朱耷（1626–1705）生平年表、白眼美学、留白构图、花鸟山水与传世《鱼鸭图卷》。 | [Demo](https://tools.xiaosang.cc/bada-shanren-art/) · [Repo](https://github.com/holynova/bada-shanren-art) |
 | Poteto 实践手册 | <img width="320" alt="Poteto 实践手册移动版网页预览" src="./thumbs/portfolio-poteto-handbook.webp"> | 精选 @poteto（Lauren Tan）26 条 AI 工程实战与 33 段可一键复制英文原版 Prompt，含双语对照、场景检索与结果分享卡。 | [Demo](https://tools.xiaosang.cc/poteto-handbook/) · [Repo](https://github.com/holynova/poteto-handbook) |
