@@ -11,6 +11,7 @@
 
 | 项目 | 预览 | 简介 | 链接 |
 |---|---|---|---|
+| 调式琴房 · Piano Modes | <img width="320" alt="调式琴房卡通互动钢琴预览" src="./thumbs/portfolio-piano-modes.webp"> | 选 12 首经典钢琴曲，在 C 大调、自然小调与和声小调间无断层实时切调，含乐句自动切调、Yamaha C5 采样音色与卡通互动琴键。 | [Demo](https://piano-modes.xiaosang.cc/) · [Repo](https://github.com/holynova/piano-modes) |
 | 怪诞刺绣社 | <img width="320" alt="怪诞刺绣社" src="./thumbs/portfolio-odd-stitches.webp"> | 125 枚超现实刺绣章插画。按绣字搜索，放大查看针脚，收藏或下载喜欢的作品。 | [Demo](https://odd-stitches.xiaosang.cc/) · [Repo](https://github.com/holynova/odd-stitches) |
 | 董其昌艺术全览图志 | <img width="320" alt="董其昌艺术全览图志交互图志预览" src="./thumbs/portfolio-dong-qichang-art.webp"> | 以交互图表与 17 幅博物馆原作高清图版全景拆解董其昌（1555–1636）南北宗画论、笔墨势法、书画交融与传世《关山雪霁图卷》。 | [Demo](https://tools.xiaosang.cc/dong-qichang-art/) · [Repo](https://github.com/holynova/dong-qichang-art) |
 | 八大山人艺术全览图志 | <img width="320" alt="八大山人艺术全览图志交互图志预览" src="./thumbs/portfolio-bada-shanren-art.webp"> | 以交互图表与 17 幅博物馆馆藏原作全景梳理朱耷（1626–1705）生平年表、白眼美学、留白构图、花鸟山水与传世《鱼鸭图卷》。 | [Demo](https://tools.xiaosang.cc/bada-shanren-art/) · [Repo](https://github.com/holynova/bada-shanren-art) |
