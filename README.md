@@ -11,6 +11,7 @@
 
 | 项目 | 预览 | 简介 | 链接 |
 |---|---|---|---|
+| 荒诞日常 | <img width="320" alt="荒诞日常" src="./thumbs/portfolio-absurd-design.webp"> | 从降噪锅耳机到给月亮换灯泡，三辑 110 张 AI 荒诞影像。可按编号检索、随机看图、收藏或保存单图二维码分享卡。 | [Demo](https://absurd-design.xiaosang.cc/) · [Repo](https://github.com/holynova/absurd-design) |
 | 何伟《纽约客》二十七年全集 | <img width="320" alt="何伟纽约客二十七年全集档案预览" src="./thumbs/portfolio-peter-hessler-newyorker-archive.webp"> | 收录何伟（Peter Hessler）2000–2026 年发表于《纽约客》的全部 89 篇文章（66 篇纸刊、23 篇网刊），含期号、双标题对照、译著交叉索引与离线二维码分享卡。 | [Demo](https://peter-hessler-newyorker-archive.xiaosang.cc/) · [Repo](https://github.com/holynova/peter-hessler-newyorker-archive) |
 | 纸间 · Paper Flow | <img width="320" alt="纸间 Paper Flow 3D 书流预览" src="./thumbs/portfolio-paper-flow.webp"> | 收录 121 本豆瓣已读纸质书的 3D 书流与拟真翻页短评手记：平装书脊光影、丝滑直开过渡、平铺检索与离线二维码分享卡。 | [Demo](https://paper-flow.xiaosang.cc/) · [Repo](https://github.com/holynova/paper-flow) |
 | 神奇提示词 · Magic Prompts | <img width="320" alt="神奇提示词三栏中英双语工作台预览" src="./thumbs/portfolio-magic-prompts.webp"> | 精选 67 条高杠杆 AI 提示词工作台，含 38 条英文原句中译、实时检索、分类筛选、一键复制与离线二维码分享卡。 | [Demo](https://tools.xiaosang.cc/magic-prompts/) · [Repo](https://github.com/holynova/magic-prompts) |
