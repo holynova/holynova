@@ -11,6 +11,7 @@
 
 | 项目 | 预览 | 简介 | 链接 |
 |---|---|---|---|
+| 落字 · 真实物理文字实验室 | <img width="320" alt="落字真实物理文字塌陷预览" src="./thumbs/portfolio-falling-text-physics.webp"> | 基于 Matter.js 的空白页真实刚体落字实验：静止 1 秒后墙体塌陷，内置 7 种物理模式、自定义文字排版、实时调参面板与离线二维码分享卡。 | [Demo](https://tools.xiaosang.cc/falling-text-physics/) · [Repo](https://github.com/holynova/falling-text-physics) |
 | 扑克卡牌动效工坊 · Poker Card Studio | <img width="320" alt="扑克卡牌动效工坊 3D 德州牌局预览" src="./thumbs/portfolio-poker-card-studio.webp"> | 基于 Three.js 与 GPU 顶点形变的 3D 扑克卡牌动效工坊：12 幕零穿模花式手法与德州牌局、姚记经典卡面卡背、5 套影棚柔光与实时屏幕空间接触阴影。 | [Demo](https://poker-card-studio.xiaosang.cc/) · [Repo](https://github.com/holynova/poker-card-studio) |
 | 荒诞日常 | <img width="320" alt="荒诞日常" src="./thumbs/portfolio-absurd-design.webp"> | 从降噪锅耳机到给月亮换灯泡，五辑 210 张 AI 荒诞影像。可按编号检索、随机看图、收藏或保存单图二维码分享卡。 | [Demo](https://absurd-design.xiaosang.cc/) · [Repo](https://github.com/holynova/absurd-design) |
 | 何伟《纽约客》二十七年全集 | <img width="320" alt="何伟纽约客二十七年全集档案预览" src="./thumbs/portfolio-peter-hessler-newyorker-archive.webp"> | 收录何伟（Peter Hessler）2000–2026 年发表于《纽约客》的全部 89 篇文章（66 篇纸刊、23 篇网刊），含期号、双标题对照、译著交叉索引与离线二维码分享卡。 | [Demo](https://peter-hessler-newyorker-archive.xiaosang.cc/) · [Repo](https://github.com/holynova/peter-hessler-newyorker-archive) |
