@@ -11,7 +11,7 @@
 
 | 项目 | 预览 | 简介 | 链接 |
 |---|---|---|---|
-| WattBar · Mac 充电功率状态栏工具 | <img width="320" alt="WattBar macOS 充电功率状态栏工具预览" src="./thumbs/portfolio-wattbar.webp"> | 仅 324 KB 的原生 macOS 菜单栏工具：基于 IOKit 监听内建接口线缆插入，充电时实时显示充电功率、PD 握手防抖轻提示与三种功率口径切换。 | [Demo](https://tools.xiaosang.cc/wattbar/) · [下载](https://github.com/holynova/wattbar/releases/latest) · [Repo](https://github.com/holynova/wattbar) |
+| WattBar · Mac 充电功率状态栏工具 | <img width="320" alt="WattBar macOS 充电功率状态栏工具预览" src="./thumbs/portfolio-wattbar.webp"> | 原生 macOS 菜单栏工具（Swift / IOKit）：定制应用图标、中英双语、原生 About 页面，监听线缆插入并在充电时实时显示功率与屏幕右侧轻提示。 | [Demo](https://tools.xiaosang.cc/wattbar/) · [下载](https://github.com/holynova/wattbar/releases/latest) · [Repo](https://github.com/holynova/wattbar) |
 | 落字 · 真实物理文字实验室 | <img width="320" alt="落字真实物理文字塌陷预览" src="./thumbs/portfolio-falling-text-physics.webp"> | 基于 Matter.js 的空白页真实刚体落字实验：静止 1 秒后墙体塌陷，内置 7 种物理模式、自定义文字排版、实时调参面板与离线二维码分享卡。 | [Demo](https://tools.xiaosang.cc/falling-text-physics/) · [Repo](https://github.com/holynova/falling-text-physics) |
 | 扑克卡牌动效工坊 · Poker Card Studio | <img width="320" alt="扑克卡牌动效工坊 3D 德州牌局预览" src="./thumbs/portfolio-poker-card-studio.webp"> | 基于 Three.js 与 GPU 顶点形变的 3D 扑克卡牌动效工坊：12 幕零穿模花式手法与德州牌局、姚记经典卡面卡背、5 套影棚柔光与实时屏幕空间接触阴影。 | [Demo](https://poker-card-studio.xiaosang.cc/) · [Repo](https://github.com/holynova/poker-card-studio) |
 | 荒诞日常 | <img width="320" alt="荒诞日常" src="./thumbs/portfolio-absurd-design.webp"> | 从降噪锅耳机到给月亮换灯泡，五辑 210 张 AI 荒诞影像。可按编号检索、随机看图、收藏或保存单图二维码分享卡。 | [Demo](https://absurd-design.xiaosang.cc/) · [Repo](https://github.com/holynova/absurd-design) |
