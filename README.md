@@ -11,8 +11,8 @@
 
 | 项目 | 预览 | 简介 | 链接 |
 |---|---|---|---|
-| 切点 · 视频术语图鉴 | <img width="320" alt="切点视频术语图鉴预览" src="./thumbs/portfolio-cut-terms.webp"> | 用 4 秒 24 fps 无声动画直观讲解 100 条拍摄与剪辑术语，支持中英对照、逐帧拖动、离线运行与二维码分享卡。 | [Demo](https://cut-terms.xiaosang.cc/) · [Repo](https://github.com/holynova/cut-terms) |
-| 游戏手感图鉴 | <img width="320" alt="游戏手感图鉴预览" src="./thumbs/portfolio-game-terms.webp"> | 面向新手的 100 个游戏手感双语交互演示，支持 A/B 实时调参对比、慢放、参数化 AI Prompt 与二维码分享卡。 | [Demo](https://game-terms.xiaosang.cc/) · [Repo](https://github.com/holynova/game-terms) |
+| 切点 · 视频术语图鉴 | <img width="320" alt="切点视频术语图鉴动态预览：J-Cut、焦点转移与升格对比" src="./thumbs/portfolio-cut-terms.gif"> | 用 4 秒 24 fps 无声动画直观讲解 100 条拍摄与剪辑术语，支持中英对照、逐帧拖动、离线运行与二维码分享卡。 | [Demo](https://cut-terms.xiaosang.cc/) · [Repo](https://github.com/holynova/cut-terms) |
+| 游戏手感图鉴 | <img width="320" alt="游戏手感图鉴动态预览：命中停顿、TTK 与范围伤害对比" src="./thumbs/portfolio-game-terms.gif"> | 面向新手的 100 个游戏手感双语交互演示，支持 A/B 实时调参对比、慢放、参数化 AI Prompt 与二维码分享卡。 | [Demo](https://game-terms.xiaosang.cc/) · [Repo](https://github.com/holynova/game-terms) |
 | WattBar · Mac 充电功率状态栏工具 | <img width="320" alt="WattBar macOS 充电功率状态栏工具预览" src="./thumbs/portfolio-wattbar.webp"> | 原生 macOS 菜单栏工具（Swift / IOKit）：定制应用图标、中英双语、原生 About 页面，监听线缆插入并在充电时实时显示功率与屏幕右侧轻提示。 | [Demo](https://tools.xiaosang.cc/wattbar/) · [下载](https://github.com/holynova/wattbar/releases/latest) · [Repo](https://github.com/holynova/wattbar) |
 | 落字 · 真实物理文字实验室 | <img width="320" alt="落字真实物理文字实验室 v2.0 预览" src="./thumbs/portfolio-falling-text-physics.webp"> | 基于 Matter.js 的暖纸墨色真实刚体落字实验室：17 种模式（7 物理 + 10 朱赢椿《设计诗》拆字/溶解/模糊/洇粗变化）、10 倍 GPU 图集引擎、中英双语与右侧可收缩面板。 | [Demo](https://tools.xiaosang.cc/falling-text-physics/) · [Repo](https://github.com/holynova/falling-text-physics) |
 | 扑克卡牌动效工坊 · Poker Card Studio | <img width="320" alt="扑克卡牌动效工坊 3D 德州牌局预览" src="./thumbs/portfolio-poker-card-studio.webp"> | 基于 Three.js 与 GPU 顶点形变的 3D 扑克卡牌动效工坊：12 幕零穿模花式手法与德州牌局、姚记经典卡面卡背、5 套影棚柔光与实时屏幕空间接触阴影。 | [Demo](https://poker-card-studio.xiaosang.cc/) · [Repo](https://github.com/holynova/poker-card-studio) |
