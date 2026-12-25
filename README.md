@@ -11,6 +11,7 @@
 
 | 项目 | 预览 | 简介 | 链接 |
 |---|---|---|---|
+| 路普循环 · 青铜三消 | <img width="320" alt="路普循环 · 青铜三消" src="./thumbs/portfolio-bronze-match3.webp"> | 先消盘，再消匜，水流冲过整列。为编钟蓄力，敲响后让水浪与剑光交汇。图鉴里能查 11 件青铜器的读音和用途。 | [Demo](https://bronze-match3.xiaosang.cc/) · [Repo](https://github.com/holynova/bronze-match3) |
 | 银龙水境 · Silver River | <img width="320" alt="银龙水境 · Silver River" src="./thumbs/portfolio-arowana-aquarium.webp"> | 一大一小两条银龙在沉木和水草间巡游。听回水和气泡声，切到月光下，看豹纹翼甲鲶沿砂床觅食。 | [Demo](https://tools.xiaosang.cc/arowana-aquarium/) · [Repo](https://github.com/holynova/arowana-aquarium) |
 | Frosted Noël · 毛玻璃圣诞贺卡 | <img width="320" alt="Frosted Noël · 毛玻璃圣诞贺卡" src="./thumbs/portfolio-frosted-christmas.webp"> | 拖动 11 款毛玻璃圣诞场景，调整柔焦和光晕，为松针琉璃树换上四款顶星，导出高清贺卡或带二维码的分享图。 | [Demo](https://tools.xiaosang.cc/frosted-christmas/) · [Repo](https://github.com/holynova/frosted-christmas) |
 | 中学生作文俗套大全 | <img width="320" alt="中学生作文俗套大全实证图鉴预览" src="./thumbs/portfolio-essay-cliches-2006.webp"> | 基于 2,317 篇真实中学生作文整理的 48 个 2006 年前后八股典故、吐槽拆解、5 张手绘小黑配图、统计复盘与二维码分享卡。 | [Demo](https://tools.xiaosang.cc/essay-cliches-2006/) · [Repo](https://github.com/holynova/essay-cliches-2006) |
