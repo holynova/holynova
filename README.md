@@ -11,6 +11,7 @@
 
 | 项目 | 预览 | 简介 | 链接 |
 |---|---|---|---|
+| Frosted Noël · 毛玻璃圣诞贺卡 | <img width="320" alt="Frosted Noël · 毛玻璃圣诞贺卡" src="./thumbs/portfolio-frosted-christmas.webp"> | 拖动 11 款毛玻璃圣诞场景，调整柔焦和光晕，为松针琉璃树换上四款顶星，导出高清贺卡或带二维码的分享图。 | [Demo](https://tools.xiaosang.cc/frosted-christmas/) · [Repo](https://github.com/holynova/frosted-christmas) |
 | 中学生作文俗套大全 | <img width="320" alt="中学生作文俗套大全实证图鉴预览" src="./thumbs/portfolio-essay-cliches-2006.webp"> | 基于 2,317 篇真实中学生作文整理的 48 个 2006 年前后八股典故、吐槽拆解、5 张手绘小黑配图、统计复盘与二维码分享卡。 | [Demo](https://tools.xiaosang.cc/essay-cliches-2006/) · [Repo](https://github.com/holynova/essay-cliches-2006) |
 | 切点 · 视频术语图鉴 | <img width="320" alt="切点视频术语图鉴动态预览：J-Cut、焦点转移与升格对比" src="./thumbs/portfolio-cut-terms.gif"> | 用 4 秒 24 fps 无声动画直观讲解 100 条拍摄与剪辑术语，支持中英对照、逐帧拖动、离线运行与二维码分享卡。 | [Demo](https://cut-terms.xiaosang.cc/) · [Repo](https://github.com/holynova/cut-terms) |
 | 游戏手感图鉴 | <img width="320" alt="游戏手感图鉴动态预览：命中停顿、TTK 与范围伤害对比" src="./thumbs/portfolio-game-terms.gif"> | 面向新手的 100 个游戏手感双语交互演示，支持 A/B 实时调参对比、慢放、参数化 AI Prompt 与二维码分享卡。 | [Demo](https://game-terms.xiaosang.cc/) · [Repo](https://github.com/holynova/game-terms) |
