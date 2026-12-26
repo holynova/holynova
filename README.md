@@ -11,6 +11,9 @@
 
 | 项目 | 预览 | 简介 | 链接 |
 |---|---|---|---|
+| 像素编曲台 | <img width="240" alt="像素编曲台" src="./thumbs/portfolio-pixel-arranger.webp"> | 把 MIDI 改编成 8 位芯片音乐。比较原曲和重编版，调整四条声部，导出 WAV 或 MIDI。 | [打开](https://pixel-arranger.xiaosang.cc/) · [Repo](https://github.com/holynova/pixel-arranger) |
+| 机械音花园 | <img width="240" alt="机械音花园" src="./thumbs/portfolio-chimeworks.webp"> | 弹球落在弦、木琴、铜钹和金属音条上，完成 1,372 次击打。可跳到五处乐段，观看 3 分 28 秒的演奏。 | [观看](https://chimeworks.xiaosang.cc/) · [Repo](https://github.com/holynova/chimeworks) |
+| Pocket Color Films | <img width="240" alt="Pocket Color Films" src="./thumbs/portfolio-pocket-color-films.webp"> | 四支 18 秒产品概念片，展示透明掌机、两版机械键盘和逐层展开的 Mac mini。 | [观看](https://pocket-color-films.xiaosang.cc/) · [Repo](https://github.com/holynova/pocket-color-films) |
 | 轨迹放映室 | <img width="240" alt="轨迹放映室" src="./thumbs/portfolio-shanghai-rides.webp"> | 先移开山体和屋顶，看轨道与载具怎样连接，再坐上第一排。四部 Blender 短片带你看上海迪士尼的三座过山车和雷鸣山漂流。 | [观看](https://shanghai-rides.xiaosang.cc/) · [Repo](https://github.com/holynova/shanghai-rides) |
 | 破空防线 | <img width="240" alt="破空防线" src="./thumbs/portfolio-skybreak-survivors.webp"> | 在悬空港迎击四波无人机。三名英雄各有三种技能，拾取晶体升级，迎战赤铠将军。Windows 单人生存射击。 | [下载](https://skybreak-survivors.xiaosang.cc/) · [Repo](https://github.com/holynova/skybreak-survivors) |
 | 接话小抄 | <img width="240" alt="接话小抄" src="./thumbs/portfolio-how-to-reply.webp"> | 同事打趣、亲戚追问收入，怎么接话？AI 从小红书评论和楼中楼里挑出能解围或逗笑人的回答，按场景整理，可搜索、收藏和分享。 | [Demo](https://reply.xiaosang.cc/) · [Repo](https://github.com/holynova/how-to-reply) |
