@@ -11,7 +11,7 @@
 
 | 项目 | 预览 | 简介 | 链接 |
 |---|---|---|---|
-| 外企英语 | <img width="320" alt="外企英语" src="./thumbs/portfolio-office-english.webp"> | 开会没听清、暂时接不了急活、想请同事看 PR，英语怎么说？74 个场景各有三种回应，另附 52 条缩写和插图 PDF。 | [Demo](https://office-english.xiaosang.cc/) · [Repo](https://github.com/holynova/office-english) |
+| 外企英语 | <img width="320" alt="外企英语" src="./thumbs/portfolio-office-english.webp"> | 开会没听清、暂时接不了急活、想请同事看 PR，英语怎么说？80 个场景各有三种回应，另附 52 条缩写和插图 PDF。 | [Demo](https://office-english.xiaosang.cc/) · [Repo](https://github.com/holynova/office-english) |
 | 路普循环 · 青铜三消 | <img width="320" alt="路普循环 · 青铜三消" src="./thumbs/portfolio-bronze-match3.webp"> | 先消盘，再消匜，水流冲过整列。为编钟蓄力，敲响后让水浪与剑光交汇。图鉴里能查 11 件青铜器的读音和用途。 | [Demo](https://bronze-match3.xiaosang.cc/) · [Repo](https://github.com/holynova/bronze-match3) |
 | 银龙水境 · Silver River | <img width="320" alt="银龙水境 · Silver River" src="./thumbs/portfolio-arowana-aquarium.webp"> | 一大一小两条银龙在沉木和水草间巡游。听回水和气泡声，切到月光下，看豹纹翼甲鲶沿砂床觅食。 | [Demo](https://tools.xiaosang.cc/arowana-aquarium/) · [Repo](https://github.com/holynova/arowana-aquarium) |
 | Frosted Noël · 毛玻璃圣诞贺卡 | <img width="320" alt="Frosted Noël · 毛玻璃圣诞贺卡" src="./thumbs/portfolio-frosted-christmas.webp"> | 拖动 11 款毛玻璃圣诞场景，调整柔焦和光晕，为松针琉璃树换上四款顶星，导出高清贺卡或带二维码的分享图。 | [Demo](https://tools.xiaosang.cc/frosted-christmas/) · [Repo](https://github.com/holynova/frosted-christmas) |
