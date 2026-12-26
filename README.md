@@ -11,6 +11,7 @@
 
 | 项目 | 预览 | 简介 | 链接 |
 |---|---|---|---|
+| 轨迹放映室 | <img width="240" alt="轨迹放映室" src="./thumbs/portfolio-shanghai-rides.webp"> | 先移开山体和屋顶，看轨道与载具怎样连接，再坐上第一排。四部 Blender 短片带你看上海迪士尼的三座过山车和雷鸣山漂流。 | [观看](https://shanghai-rides.xiaosang.cc/) · [Repo](https://github.com/holynova/shanghai-rides) |
 | 破空防线 | <img width="240" alt="破空防线" src="./thumbs/portfolio-skybreak-survivors.webp"> | 在悬空港迎击四波无人机。三名英雄各有三种技能，拾取晶体升级，迎战赤铠将军。Windows 单人生存射击。 | [下载](https://skybreak-survivors.xiaosang.cc/) · [Repo](https://github.com/holynova/skybreak-survivors) |
 | 接话小抄 | <img width="240" alt="接话小抄" src="./thumbs/portfolio-how-to-reply.webp"> | 同事打趣、亲戚追问收入，怎么接话？AI 从小红书评论和楼中楼里挑出能解围或逗笑人的回答，按场景整理，可搜索、收藏和分享。 | [Demo](https://reply.xiaosang.cc/) · [Repo](https://github.com/holynova/how-to-reply) |
 | 外企英语 | <img width="320" alt="外企英语" src="./thumbs/portfolio-office-english.webp"> | 开会没听清、暂时接不了急活、想请同事看 PR，英语怎么说？80 个场景各有三种回应，另附 52 条缩写和插图 PDF。 | [Demo](https://office-english.xiaosang.cc/) · [Repo](https://github.com/holynova/office-english) |
