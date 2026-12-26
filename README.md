@@ -11,6 +11,7 @@
 
 | 项目 | 预览 | 简介 | 链接 |
 |---|---|---|---|
+| 破空防线 | <img width="240" alt="破空防线" src="./thumbs/portfolio-skybreak-survivors.webp"> | 在悬空港迎击四波无人机。三名英雄各有三种技能，拾取晶体升级，迎战赤铠将军。Windows 单人生存射击。 | [下载](https://skybreak-survivors.xiaosang.cc/) · [Repo](https://github.com/holynova/skybreak-survivors) |
 | 接话小抄 | <img width="240" alt="接话小抄" src="./thumbs/portfolio-how-to-reply.webp"> | 同事打趣、亲戚追问收入，怎么接话？AI 从小红书评论和楼中楼里挑出能解围或逗笑人的回答，按场景整理，可搜索、收藏和分享。 | [Demo](https://reply.xiaosang.cc/) · [Repo](https://github.com/holynova/how-to-reply) |
 | 外企英语 | <img width="320" alt="外企英语" src="./thumbs/portfolio-office-english.webp"> | 开会没听清、暂时接不了急活、想请同事看 PR，英语怎么说？80 个场景各有三种回应，另附 52 条缩写和插图 PDF。 | [Demo](https://office-english.xiaosang.cc/) · [Repo](https://github.com/holynova/office-english) |
 | 路普循环 · 青铜三消 | <img width="320" alt="路普循环 · 青铜三消" src="./thumbs/portfolio-bronze-match3.webp"> | 先消盘，再消匜，水流冲过整列。为编钟蓄力，敲响后让水浪与剑光交汇。图鉴里能查 11 件青铜器的读音和用途。 | [Demo](https://bronze-match3.xiaosang.cc/) · [Repo](https://github.com/holynova/bronze-match3) |
