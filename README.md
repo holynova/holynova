@@ -11,6 +11,7 @@
 
 | 项目 | 预览 | 简介 | 链接 |
 |---|---|---|---|
+| 接话小抄 | <img width="240" alt="接话小抄" src="./thumbs/portfolio-how-to-reply.webp"> | 被同事打趣、被亲戚追问收入，怎么接话？从小红书点赞和收藏都过千的笔记里，挑出能解围或逗笑人的高赞回复。可按场景搜索、收藏和分享。 | [Demo](https://reply.xiaosang.cc/) · [Repo](https://github.com/holynova/how-to-reply) |
 | 外企英语 | <img width="320" alt="外企英语" src="./thumbs/portfolio-office-english.webp"> | 开会没听清、暂时接不了急活、想请同事看 PR，英语怎么说？80 个场景各有三种回应，另附 52 条缩写和插图 PDF。 | [Demo](https://office-english.xiaosang.cc/) · [Repo](https://github.com/holynova/office-english) |
 | 路普循环 · 青铜三消 | <img width="320" alt="路普循环 · 青铜三消" src="./thumbs/portfolio-bronze-match3.webp"> | 先消盘，再消匜，水流冲过整列。为编钟蓄力，敲响后让水浪与剑光交汇。图鉴里能查 11 件青铜器的读音和用途。 | [Demo](https://bronze-match3.xiaosang.cc/) · [Repo](https://github.com/holynova/bronze-match3) |
 | 银龙水境 · Silver River | <img width="320" alt="银龙水境 · Silver River" src="./thumbs/portfolio-arowana-aquarium.webp"> | 一大一小两条银龙在沉木和水草间巡游。听回水和气泡声，切到月光下，看豹纹翼甲鲶沿砂床觅食。 | [Demo](https://tools.xiaosang.cc/arowana-aquarium/) · [Repo](https://github.com/holynova/arowana-aquarium) |

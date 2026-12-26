@@ -11,6 +11,7 @@
 
 | Project | Preview | Description | Links |
 |---|---|---|---|
+| Reply Deck | <img width="240" alt="Reply Deck" src="./thumbs/portfolio-how-to-reply.webp"> | A coworker needles you or a relative asks about your pay. Browse tactful and funny replies from popular Xiaohongshu posts, search by situation and share a card. | [Demo](https://reply.xiaosang.cc/) · [Repo](https://github.com/holynova/how-to-reply) |
 | Office English | <img width="320" alt="Office English" src="./thumbs/portfolio-office-english.webp"> | Ask a colleague to repeat a point, turn down a rush request or get a PR reviewed. Compare three replies in each of 80 scenarios, with 52 abbreviations and an illustrated PDF. | [Demo](https://office-english.xiaosang.cc/) · [Repo](https://github.com/holynova/office-english) |
 | Bronze Match 3 | <img width="320" alt="Bronze Match 3" src="./thumbs/portfolio-bronze-match3.webp"> | Match basins, then pouring vessels to clear a column. Ring the bell to combine waves and sword strikes. Explore the names and uses of 11 bronzes in Chinese. | [Demo](https://bronze-match3.xiaosang.cc/) · [Repo](https://github.com/holynova/bronze-match3) |
 | Silver River · Arowana Aquarium | <img width="320" alt="Silver River · Arowana Aquarium" src="./thumbs/portfolio-arowana-aquarium.webp"> | Watch two silver arowanas glide between driftwood and aquatic plants. Turn on water sounds and switch to moonlight to follow a sailfin pleco along the sand. | [Demo](https://tools.xiaosang.cc/arowana-aquarium/) · [Repo](https://github.com/holynova/arowana-aquarium) |
