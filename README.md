@@ -11,6 +11,7 @@
 
 | 项目 | 预览 | 简介 | 链接 |
 |---|---|---|---|
+| 高斯泼溅实验室 | <img width="240" alt="高斯泼溅实验室" src="./thumbs/portfolio-gaussian-splatting-lab.webp"> | 旋转翠鸟、水母和土星，在点云、椭圆与泼溅之间切换，动手观察三维高斯如何投影、遮挡和叠加。 | [Demo](https://tools.xiaosang.cc/gaussian-splatting-lab/) · [Repo](https://github.com/holynova/gaussian-splatting-lab) |
 | 点绘群岛 | <img width="240" alt="点绘群岛" src="./thumbs/portfolio-painted-cloud.webp"> | 将《神奈川冲浪里》《星夜》等五幅名画变成可旋转的三维小岛，听着粒子落下的声音，看画面逐层成形。 | [Demo](https://tools.xiaosang.cc/painted-cloud/) · [Repo](https://github.com/holynova/painted-cloud) |
 | 咔嚓解压室 · Crisp Room | <img width="240" alt="咔嚓解压室 3D 果冻切画与 ASMR 解压" src="./thumbs/portfolio-crisp-room.webp"> | 12 种 WebGL 2 实时 3D 解压玩具与 62 组近距离拟音：果冻切画 190 刀显影、3D 揉捏回弹、铲蜡皮、修马蹄与爆浆捏捏，支持本地传图与二维码分享卡。 | [试玩](https://tools.xiaosang.cc/crisp-room/) · [Repo](https://github.com/holynova/crisp-room) |
 | 微境志 · Tiny Atlas | <img width="240" alt="微境志 Tiny Atlas 三维微缩景观" src="./thumbs/portfolio-tiny-atlas.webp"> | 80 座可旋转、可近观的 Three.js 三维微缩景观与 160 张 4K Cycles 光追相册，涵盖游戏世界、中国城市与掌中奇境，支持点按对焦、昼夜四季与二维码分享卡。 | [打开](https://tiny-atlas.xiaosang.cc/) · [Repo](https://github.com/holynova/tiny-atlas) |
