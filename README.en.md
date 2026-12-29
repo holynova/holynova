@@ -11,6 +11,7 @@
 
 | Project | Preview | Description | Links |
 |---|---|---|---|
+| Tiny Atlas | <img width="240" alt="Tiny Atlas 3D miniature dioramas" src="./thumbs/portfolio-tiny-atlas.webp"> | 80 interactive Three.js 3D miniature dioramas paired with 160 4K Cycles ray-traced plates across Game Worlds, Chinese Cities, and Pocket Wonders, with tap-to-focus DoF, seasons, lighting, and QR share cards. | [Open](https://tiny-atlas.xiaosang.cc/) · [Repo](https://github.com/holynova/tiny-atlas) |
 | DotA Survivors | <img width="240" alt="DotA Survivors hero selection" src="./thumbs/portfolio-dota-survivors.webp"> | Pick one of five DotA Allstars heroes, hold mid, buy gear and face Roshan in a ten-minute run or a 90-second trial. | [Play](https://dota-survivors.xiaosang.cc/) · [Repo](https://github.com/holynova/dota-survivors) |
 | Pixel Arranger | <img width="240" alt="Pixel Arranger" src="./thumbs/portfolio-pixel-arranger.webp"> | Turn a MIDI file into chip music. Compare the original and the new arrangement, mix four voices and export WAV or MIDI. | [Open](https://pixel-arranger.xiaosang.cc/) · [Repo](https://github.com/holynova/pixel-arranger) |
 | Clockgarden | <img width="240" alt="Clockgarden" src="./thumbs/portfolio-chimeworks.webp"> | Watch marbles strike strings, wood, brass and bells 1,372 times in a 3:28 mechanical concert. Jump to five moments in the performance. | [Watch](https://chimeworks.xiaosang.cc/) · [Repo](https://github.com/holynova/chimeworks) |

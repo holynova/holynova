@@ -11,6 +11,7 @@
 
 | 项目 | 预览 | 简介 | 链接 |
 |---|---|---|---|
+| 微境志 · Tiny Atlas | <img width="240" alt="微境志 Tiny Atlas 三维微缩景观" src="./thumbs/portfolio-tiny-atlas.webp"> | 80 座可旋转、可近观的 Three.js 三维微缩景观与 160 张 4K Cycles 光追相册，涵盖游戏世界、中国城市与掌中奇境，支持点按对焦、昼夜四季与二维码分享卡。 | [打开](https://tiny-atlas.xiaosang.cc/) · [Repo](https://github.com/holynova/tiny-atlas) |
 | DotA 幸存者 | <img width="240" alt="DotA 幸存者英雄酒馆" src="./thumbs/portfolio-dota-survivors.webp"> | 从五位英雄中选一位守住中路，打钱出装，挑战肉山。可玩 10 分钟经典局或 90 秒试炼。 | [试玩](https://dota-survivors.xiaosang.cc/) · [Repo](https://github.com/holynova/dota-survivors) |
 | 像素编曲台 | <img width="240" alt="像素编曲台" src="./thumbs/portfolio-pixel-arranger.webp"> | 把 MIDI 改编成 8 位芯片音乐。比较原曲和重编版，调整四条声部，导出 WAV 或 MIDI。 | [打开](https://pixel-arranger.xiaosang.cc/) · [Repo](https://github.com/holynova/pixel-arranger) |
 | 机械音花园 | <img width="240" alt="机械音花园" src="./thumbs/portfolio-chimeworks.webp"> | 弹球落在弦、木琴、铜钹和金属音条上，完成 1,372 次击打。可跳到五处乐段，观看 3 分 28 秒的演奏。 | [观看](https://chimeworks.xiaosang.cc/) · [Repo](https://github.com/holynova/chimeworks) |
