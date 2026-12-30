@@ -11,6 +11,8 @@
 
 | 项目 | 预览 | 简介 | 链接 |
 |---|---|---|---|
+| 飞越世界 · 归来上海 | <img width="240" alt="飞越世界 · 归来上海" src="./thumbs/portfolio-soaring-horizon.webp"> | 受上海迪士尼《飞越地平线》启发的第一人称 60fps 3D 环球飞行体验：从阿尔卑斯雪峰越岭俯冲，穿越极光冰原、珊瑚岛、红岩峡谷与桂林漓江，最终归来上海陆家嘴烟花夜空。 | [Demo](https://tools.xiaosang.cc/soaring-horizon/) · [Repo](https://github.com/holynova/soaring-horizon) |
+| 沉落宝藏之战 · 3D 航线图鉴 | <img width="240" alt="沉落宝藏之战 3D 航线图鉴" src="./thumbs/portfolio-sunken-voyage.webp"> | 基于公开资料推演的上海迪士尼《加勒比海盗——沉落宝藏之战》Three.js 三维空间模型：支持立体全景、俯视平面与乘船视角，12 幕逐段对照 4K 实拍并附 Blender GLB 模型。 | [Demo](https://tools.xiaosang.cc/sunken-voyage/) · [Repo](https://github.com/holynova/sunken-voyage) |
 | 高斯泼溅实验室 | <img width="240" alt="高斯泼溅实验室" src="./thumbs/portfolio-gaussian-splatting-lab.webp"> | 旋转翠鸟、水母和土星，在点云、椭圆与泼溅之间切换，动手观察三维高斯如何投影、遮挡和叠加。 | [Demo](https://tools.xiaosang.cc/gaussian-splatting-lab/) · [Repo](https://github.com/holynova/gaussian-splatting-lab) |
 | 点绘群岛 | <img width="240" alt="点绘群岛" src="./thumbs/portfolio-painted-cloud.webp"> | 绕到浪峰背后看富士山，穿过柏树看星空下的村庄。五幅名画重建为可环绕的三维点云场景，支持逐层打印和原画对照。 | [Demo](https://tools.xiaosang.cc/painted-cloud/) · [Repo](https://github.com/holynova/painted-cloud) |
 | 咔嚓解压室 · Crisp Room | <img width="240" alt="咔嚓解压室 3D 果冻切画与 ASMR 解压" src="./thumbs/portfolio-crisp-room.webp"> | 12 种 WebGL 2 实时 3D 解压玩具与 62 组近距离拟音：果冻切画 190 刀显影、3D 揉捏回弹、铲蜡皮、修马蹄与爆浆捏捏，支持本地传图与二维码分享卡。 | [试玩](https://tools.xiaosang.cc/crisp-room/) · [Repo](https://github.com/holynova/crisp-room) |
